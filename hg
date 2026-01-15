@@ -1,0 +1,75 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu site</title>
+</head>
+<body>
+  <h1>Olá! Meu site está no ar 🚀</h1>
+  <p>Site criado grátis com GitHub Pages.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Peptídeos Premium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Peptídeos Premium</h1>
+    <p>Qualidade, procedência e confiança</p>
+  </header>
+
+  <section class="sobre">
+    <h2>Sobre nós</h2>
+    <p>
+      Somos especializados na comercialização de peptídeos de alta qualidade,
+      seguindo rigorosos padrões de armazenamento e procedência.
+    </p>
+  </section>
+
+  <section class="produtos">
+    <h2>Nossos Produtos</h2>
+
+    <div class="produto">
+      <h3>Peptídeo A</h3>
+      <p>Descrição curta do peptídeo, finalidade geral e informações básicas.</p>
+      <span class="preco">R$ 299,00</span>
+      <a href="#" class="botao">Comprar</a>
+    </div>
+
+    <div class="produto">
+      <h3>Peptídeo B</h3>
+      <p>Descrição curta do peptídeo, finalidade geral e informações básicas.</p>
+      <span class="preco">R$ 399,00</span>
+      <a href="#" class="botao">Comprar</a>
+    </div>
+
+    <div class="produto">
+      <h3>Peptídeo C</h3>
+      <p>Descrição curta do peptídeo, finalidade geral e informações básicas.</p>
+      <span class="preco">R$ 499,00</span>
+      <a href="#" class="botao">Comprar</a>
+    </div>
+  </section>
+
+  <section class="aviso">
+    <h2>Aviso Legal</h2>
+    <p>
+      Os produtos apresentados neste site são destinados exclusivamente
+      para fins de pesquisa, uso laboratorial ou conforme legislação vigente.
+      Não são medicamentos.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 - Peptídeos Premium</p>
+    <p>Contato: contato@seudominio.com</p>
+  </footer>
+
+</body>
+</html>
